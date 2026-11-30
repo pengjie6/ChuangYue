@@ -1931,7 +1931,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\u770B\u5E7F\u544A\u5F97\u661F\u5149"
+  m_text: "\u770B\u5E7F\u544A\u8DF3\u8FC7\u672C\u5173"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 781095ea128f1d64884a9fd28a6cead2, type: 2}
   m_sharedMaterial: {fileID: -1362382178054292002, guid: 781095ea128f1d64884a9fd28a6cead2, type: 2}
@@ -1958,12 +1958,12 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 48
-  m_fontSizeBase: 48
+  m_fontSize: 44
+  m_fontSizeBase: 44
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 22
+  m_fontSizeMax: 48
   m_fontStyle: 0
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -2841,11 +2841,10 @@ MonoBehaviour:
   m_GameObject: {fileID: 1689799214}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7c1e2f3a4b5d6c7e8f9012345678abcd, type: 3}
+  m_Script: {fileID: 11500000, guid: 2484ab8de62943c390bd8e8f719375db, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  rewardAmount: 1000
-  coinsData: {fileID: 11400000, guid: ed9c6131e9efbc040823be5eea47e972, type: 2}
+  levelsData: {fileID: 0}
 --- !u!1 &1724101282
 GameObject:
   m_ObjectHideFlags: 0
