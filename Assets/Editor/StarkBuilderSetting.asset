@@ -52,7 +52,7 @@ MonoBehaviour:
   NativeWhiteListRegex:
   - com.bytedance.starksdk
   - _Backup~
-  _appId: tt3f1d49a0a16392dd02
+  _appId: tt3b464dfba53475c907
   version: 
   autoVersion: 0
   _webglPackagePath: D:\unitystudy\project\balloonMan\tt-minigame\tt-minigame
