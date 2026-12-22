@@ -24,10 +24,10 @@ Material:
     m_Floats:
     - _InvFade: 1
     m_Colors:
-    - _BaseColor: {r: 0.39215687, g: 0, b: 0, a: 0.39215687}
-    - _Color: {r: 1, g: 1, b: 1, a: 1}
-    - _MaskColor: {r: 0.33088237, g: 0, b: 0, a: 0.39215687}
-    - _TintColor: {r: 0.5019608, g: 0.5019608, b: 0.5019608, a: 0.5019608}
+    - _BaseColor: {r: 0.070588, g: 0.215686, b: 0.372549, a: 0.39215687}
+    - _Color: {r: 0.75, g: 0.95, b: 1, a: 1}
+    - _MaskColor: {r: 0.059559, g: 0.181985, b: 0.314338, a: 0.39215687}
+    - _TintColor: {r: 0.22549, g: 0.34549, b: 0.800588, a: 0.5019608}
 --- !u!1002 &2100001
 EditorExtensionImpl:
   serializedVersion: 6

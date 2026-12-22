@@ -164,7 +164,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 8
   m_Type: 2
-  m_Color: {r: 0.23529412, g: 0.019607844, b: 0.6313726, a: 1}
+  m_Color: {r: 0.158824, g: 0.224902, b: 0.839412, a: 1}
   m_Intensity: 12
   m_Range: 8
   m_SpotAngle: 30
@@ -336,8 +336,8 @@ ParticleSystem:
       minMaxState: 0
       maxGradient:
         serializedVersion: 2
-        key0: {r: 1, g: 1, b: 1, a: 1}
-        key1: {r: 1, g: 1, b: 1, a: 1}
+        key0: {r: 0.75, g: 0.95, b: 1, a: 1}
+        key1: {r: 0.75, g: 0.95, b: 1, a: 1}
         key2: {r: 0, g: 0, b: 0, a: 0}
         key3: {r: 0, g: 0, b: 0, a: 0}
         key4: {r: 0, g: 0, b: 0, a: 0}
@@ -365,8 +365,8 @@ ParticleSystem:
         m_NumAlphaKeys: 2
       minGradient:
         serializedVersion: 2
-        key0: {r: 1, g: 1, b: 1, a: 1}
-        key1: {r: 1, g: 1, b: 1, a: 1}
+        key0: {r: 0.75, g: 0.95, b: 1, a: 1}
+        key1: {r: 0.75, g: 0.95, b: 1, a: 1}
         key2: {r: 0, g: 0, b: 0, a: 0}
         key3: {r: 0, g: 0, b: 0, a: 0}
         key4: {r: 0, g: 0, b: 0, a: 0}
@@ -392,8 +392,8 @@ ParticleSystem:
         m_Mode: 0
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
-      minColor: {r: 1, g: 1, b: 1, a: 1}
-      maxColor: {r: 1, g: 1, b: 1, a: 0.5019608}
+      minColor: {r: 0.75, g: 0.95, b: 1, a: 1}
+      maxColor: {r: 0.75, g: 0.95, b: 1, a: 0.5019608}
     startSize:
       minMaxState: 3
       scalar: 1.5
@@ -1089,12 +1089,12 @@ ParticleSystem:
       minMaxState: 1
       maxGradient:
         serializedVersion: 2
-        key0: {r: 0.627451, g: 0.73333335, b: 1, a: 0}
-        key1: {r: 0.32156864, g: 0, b: 0.9411765, a: 1}
-        key2: {r: 0.22352941, g: 0, b: 0.4392157, a: 1}
-        key3: {r: 0.06666667, g: 0.06666667, b: 0.06666667, a: 0}
-        key4: {r: 0.06666667, g: 0.06666667, b: 0.06666667, a: 0}
-        key5: {r: 0.06666667, g: 0.06666667, b: 0.06666667, a: 0}
+        key0: {r: 0.256863, g: 0.403333, b: 0.95, a: 0}
+        key1: {r: 0.180392, g: 0.22, b: 0.932353, a: 1}
+        key2: {r: 0.155882, g: 0.22, b: 0.781765, a: 1}
+        key3: {r: 0.116667, g: 0.236667, b: 0.67, a: 0}
+        key4: {r: 0.116667, g: 0.236667, b: 0.67, a: 0}
+        key5: {r: 0.116667, g: 0.236667, b: 0.67, a: 0}
         key6: {r: 0, g: 0, b: 0, a: 0}
         key7: {r: 0, g: 0, b: 0, a: 0}
         ctime0: 0
@@ -1118,12 +1118,12 @@ ParticleSystem:
         m_NumAlphaKeys: 4
       minGradient:
         serializedVersion: 2
-        key0: {r: 1, g: 0.8862745, b: 0.627451, a: 0}
-        key1: {r: 0.9411765, g: 0.6509804, b: 0, a: 1}
-        key2: {r: 0.4392157, g: 0, b: 0, a: 1}
-        key3: {r: 0.4392157, g: 0, b: 0, a: 0}
-        key4: {r: 0.06666667, g: 0.06666667, b: 0.06666667, a: 0}
-        key5: {r: 0.06666667, g: 0.06666667, b: 0.06666667, a: 0}
+        key0: {r: 0.18, g: 0.55, b: 0.95, a: 0}
+        key1: {r: 0.169412, g: 0.517647, b: 0.894118, a: 1}
+        key2: {r: 0.079059, g: 0.241569, b: 0.417255, a: 1}
+        key3: {r: 0.079059, g: 0.241569, b: 0.417255, a: 0}
+        key4: {r: 0.116667, g: 0.236667, b: 0.67, a: 0}
+        key5: {r: 0.116667, g: 0.236667, b: 0.67, a: 0}
         key6: {r: 0, g: 0, b: 0, a: 0}
         key7: {r: 0, g: 0, b: 0, a: 0}
         ctime0: 0
@@ -1145,8 +1145,8 @@ ParticleSystem:
         m_Mode: 0
         m_NumColorKeys: 5
         m_NumAlphaKeys: 4
-      minColor: {r: 1, g: 1, b: 1, a: 1}
-      maxColor: {r: 1, g: 1, b: 1, a: 1}
+      minColor: {r: 0.75, g: 0.95, b: 1, a: 1}
+      maxColor: {r: 0.75, g: 0.95, b: 1, a: 1}
   UVModule:
     enabled: 0
     frameOverTime:
@@ -2173,8 +2173,8 @@ ParticleSystem:
       minMaxState: 1
       maxGradient:
         serializedVersion: 2
-        key0: {r: 1, g: 1, b: 1, a: 1}
-        key1: {r: 1, g: 1, b: 1, a: 1}
+        key0: {r: 0.75, g: 0.95, b: 1, a: 1}
+        key1: {r: 0.75, g: 0.95, b: 1, a: 1}
         key2: {r: 0, g: 0, b: 0, a: 0}
         key3: {r: 0, g: 0, b: 0, a: 0}
         key4: {r: 0, g: 0, b: 0, a: 0}
@@ -2202,8 +2202,8 @@ ParticleSystem:
         m_NumAlphaKeys: 2
       minGradient:
         serializedVersion: 2
-        key0: {r: 1, g: 1, b: 1, a: 1}
-        key1: {r: 1, g: 1, b: 1, a: 1}
+        key0: {r: 0.75, g: 0.95, b: 1, a: 1}
+        key1: {r: 0.75, g: 0.95, b: 1, a: 1}
         key2: {r: 0, g: 0, b: 0, a: 0}
         key3: {r: 0, g: 0, b: 0, a: 0}
         key4: {r: 0, g: 0, b: 0, a: 0}
@@ -2229,8 +2229,8 @@ ParticleSystem:
         m_Mode: 0
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
-      minColor: {r: 1, g: 1, b: 1, a: 1}
-      maxColor: {r: 1, g: 1, b: 1, a: 1}
+      minColor: {r: 0.75, g: 0.95, b: 1, a: 1}
+      maxColor: {r: 0.75, g: 0.95, b: 1, a: 1}
     range: {x: 0, y: 1}
   CollisionModule:
     enabled: 0
@@ -2533,8 +2533,8 @@ ParticleSystem:
       minMaxState: 0
       maxGradient:
         serializedVersion: 2
-        key0: {r: 1, g: 1, b: 1, a: 1}
-        key1: {r: 1, g: 1, b: 1, a: 1}
+        key0: {r: 0.75, g: 0.95, b: 1, a: 1}
+        key1: {r: 0.75, g: 0.95, b: 1, a: 1}
         key2: {r: 0, g: 0, b: 0, a: 0}
         key3: {r: 0, g: 0, b: 0, a: 0}
         key4: {r: 0, g: 0, b: 0, a: 0}
@@ -2562,8 +2562,8 @@ ParticleSystem:
         m_NumAlphaKeys: 2
       minGradient:
         serializedVersion: 2
-        key0: {r: 1, g: 1, b: 1, a: 1}
-        key1: {r: 1, g: 1, b: 1, a: 1}
+        key0: {r: 0.75, g: 0.95, b: 1, a: 1}
+        key1: {r: 0.75, g: 0.95, b: 1, a: 1}
         key2: {r: 0, g: 0, b: 0, a: 0}
         key3: {r: 0, g: 0, b: 0, a: 0}
         key4: {r: 0, g: 0, b: 0, a: 0}
@@ -2589,8 +2589,8 @@ ParticleSystem:
         m_Mode: 0
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
-      minColor: {r: 1, g: 1, b: 1, a: 1}
-      maxColor: {r: 1, g: 1, b: 1, a: 1}
+      minColor: {r: 0.75, g: 0.95, b: 1, a: 1}
+      maxColor: {r: 0.75, g: 0.95, b: 1, a: 1}
     widthOverTrail:
       minMaxState: 0
       scalar: 1
@@ -2635,8 +2635,8 @@ ParticleSystem:
       minMaxState: 0
       maxGradient:
         serializedVersion: 2
-        key0: {r: 1, g: 1, b: 1, a: 1}
-        key1: {r: 1, g: 1, b: 1, a: 1}
+        key0: {r: 0.75, g: 0.95, b: 1, a: 1}
+        key1: {r: 0.75, g: 0.95, b: 1, a: 1}
         key2: {r: 0, g: 0, b: 0, a: 0}
         key3: {r: 0, g: 0, b: 0, a: 0}
         key4: {r: 0, g: 0, b: 0, a: 0}
@@ -2664,8 +2664,8 @@ ParticleSystem:
         m_NumAlphaKeys: 2
       minGradient:
         serializedVersion: 2
-        key0: {r: 1, g: 1, b: 1, a: 1}
-        key1: {r: 1, g: 1, b: 1, a: 1}
+        key0: {r: 0.75, g: 0.95, b: 1, a: 1}
+        key1: {r: 0.75, g: 0.95, b: 1, a: 1}
         key2: {r: 0, g: 0, b: 0, a: 0}
         key3: {r: 0, g: 0, b: 0, a: 0}
         key4: {r: 0, g: 0, b: 0, a: 0}
@@ -2691,8 +2691,8 @@ ParticleSystem:
         m_Mode: 0
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
-      minColor: {r: 1, g: 1, b: 1, a: 1}
-      maxColor: {r: 1, g: 1, b: 1, a: 1}
+      minColor: {r: 0.75, g: 0.95, b: 1, a: 1}
+      maxColor: {r: 0.75, g: 0.95, b: 1, a: 1}
   CustomDataModule:
     enabled: 0
     mode0: 0
@@ -2702,8 +2702,8 @@ ParticleSystem:
       minMaxState: 0
       maxGradient:
         serializedVersion: 2
-        key0: {r: 1, g: 1, b: 1, a: 1}
-        key1: {r: 1, g: 1, b: 1, a: 1}
+        key0: {r: 0.75, g: 0.95, b: 1, a: 1}
+        key1: {r: 0.75, g: 0.95, b: 1, a: 1}
         key2: {r: 0, g: 0, b: 0, a: 0}
         key3: {r: 0, g: 0, b: 0, a: 0}
         key4: {r: 0, g: 0, b: 0, a: 0}
@@ -2731,8 +2731,8 @@ ParticleSystem:
         m_NumAlphaKeys: 2
       minGradient:
         serializedVersion: 2
-        key0: {r: 1, g: 1, b: 1, a: 1}
-        key1: {r: 1, g: 1, b: 1, a: 1}
+        key0: {r: 0.75, g: 0.95, b: 1, a: 1}
+        key1: {r: 0.75, g: 0.95, b: 1, a: 1}
         key2: {r: 0, g: 0, b: 0, a: 0}
         key3: {r: 0, g: 0, b: 0, a: 0}
         key4: {r: 0, g: 0, b: 0, a: 0}
@@ -2758,8 +2758,8 @@ ParticleSystem:
         m_Mode: 0
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
-      minColor: {r: 1, g: 1, b: 1, a: 1}
-      maxColor: {r: 1, g: 1, b: 1, a: 1}
+      minColor: {r: 0.75, g: 0.95, b: 1, a: 1}
+      maxColor: {r: 0.75, g: 0.95, b: 1, a: 1}
     vector0_0:
       minMaxState: 0
       scalar: 0
@@ -2923,8 +2923,8 @@ ParticleSystem:
       minMaxState: 0
       maxGradient:
         serializedVersion: 2
-        key0: {r: 1, g: 1, b: 1, a: 1}
-        key1: {r: 1, g: 1, b: 1, a: 1}
+        key0: {r: 0.75, g: 0.95, b: 1, a: 1}
+        key1: {r: 0.75, g: 0.95, b: 1, a: 1}
         key2: {r: 0, g: 0, b: 0, a: 0}
         key3: {r: 0, g: 0, b: 0, a: 0}
         key4: {r: 0, g: 0, b: 0, a: 0}
@@ -2952,8 +2952,8 @@ ParticleSystem:
         m_NumAlphaKeys: 2
       minGradient:
         serializedVersion: 2
-        key0: {r: 1, g: 1, b: 1, a: 1}
-        key1: {r: 1, g: 1, b: 1, a: 1}
+        key0: {r: 0.75, g: 0.95, b: 1, a: 1}
+        key1: {r: 0.75, g: 0.95, b: 1, a: 1}
         key2: {r: 0, g: 0, b: 0, a: 0}
         key3: {r: 0, g: 0, b: 0, a: 0}
         key4: {r: 0, g: 0, b: 0, a: 0}
@@ -2979,8 +2979,8 @@ ParticleSystem:
         m_Mode: 0
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
-      minColor: {r: 1, g: 1, b: 1, a: 1}
-      maxColor: {r: 1, g: 1, b: 1, a: 1}
+      minColor: {r: 0.75, g: 0.95, b: 1, a: 1}
+      maxColor: {r: 0.75, g: 0.95, b: 1, a: 1}
     vector1_0:
       minMaxState: 0
       scalar: 0
@@ -3255,8 +3255,8 @@ ParticleSystem:
       minMaxState: 0
       maxGradient:
         serializedVersion: 2
-        key0: {r: 1, g: 1, b: 1, a: 1}
-        key1: {r: 1, g: 1, b: 1, a: 1}
+        key0: {r: 0.75, g: 0.95, b: 1, a: 1}
+        key1: {r: 0.75, g: 0.95, b: 1, a: 1}
         key2: {r: 0, g: 0, b: 0, a: 0}
         key3: {r: 0, g: 0, b: 0, a: 0}
         key4: {r: 0, g: 0, b: 0, a: 0}
@@ -3284,8 +3284,8 @@ ParticleSystem:
         m_NumAlphaKeys: 2
       minGradient:
         serializedVersion: 2
-        key0: {r: 1, g: 1, b: 1, a: 1}
-        key1: {r: 1, g: 1, b: 1, a: 1}
+        key0: {r: 0.75, g: 0.95, b: 1, a: 1}
+        key1: {r: 0.75, g: 0.95, b: 1, a: 1}
         key2: {r: 0, g: 0, b: 0, a: 0}
         key3: {r: 0, g: 0, b: 0, a: 0}
         key4: {r: 0, g: 0, b: 0, a: 0}
@@ -3311,8 +3311,8 @@ ParticleSystem:
         m_Mode: 0
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
-      minColor: {r: 1, g: 1, b: 1, a: 1}
-      maxColor: {r: 1, g: 1, b: 1, a: 1}
+      minColor: {r: 0.75, g: 0.95, b: 1, a: 1}
+      maxColor: {r: 0.75, g: 0.95, b: 1, a: 1}
     startSize:
       minMaxState: 0
       scalar: 1.5
@@ -4020,12 +4020,12 @@ ParticleSystem:
       minMaxState: 1
       maxGradient:
         serializedVersion: 2
-        key0: {r: 0.627451, g: 0.73333335, b: 1, a: 0}
-        key1: {r: 0.5176471, g: 0.27058825, b: 1, a: 1}
-        key2: {r: 0.22352941, g: 0, b: 0.4392157, a: 1}
-        key3: {r: 0.06666667, g: 0.06666667, b: 0.06666667, a: 0}
-        key4: {r: 0.06666667, g: 0.06666667, b: 0.06666667, a: 0}
-        key5: {r: 0.06666667, g: 0.06666667, b: 0.06666667, a: 0}
+        key0: {r: 0.256863, g: 0.403333, b: 0.95, a: 0}
+        key1: {r: 0.229412, g: 0.287647, b: 0.95, a: 1}
+        key2: {r: 0.155882, g: 0.22, b: 0.781765, a: 1}
+        key3: {r: 0.116667, g: 0.236667, b: 0.67, a: 0}
+        key4: {r: 0.116667, g: 0.236667, b: 0.67, a: 0}
+        key5: {r: 0.116667, g: 0.236667, b: 0.67, a: 0}
         key6: {r: 0, g: 0, b: 0, a: 0}
         key7: {r: 0, g: 0, b: 0, a: 0}
         ctime0: 0
@@ -4049,12 +4049,12 @@ ParticleSystem:
         m_NumAlphaKeys: 4
       minGradient:
         serializedVersion: 2
-        key0: {r: 1, g: 0.8862745, b: 0.627451, a: 0}
-        key1: {r: 0.9411765, g: 0.6509804, b: 0, a: 1}
-        key2: {r: 0.4392157, g: 0, b: 0, a: 1}
-        key3: {r: 0.4392157, g: 0, b: 0, a: 0}
-        key4: {r: 0.06666667, g: 0.06666667, b: 0.06666667, a: 0}
-        key5: {r: 0.06666667, g: 0.06666667, b: 0.06666667, a: 0}
+        key0: {r: 0.18, g: 0.55, b: 0.95, a: 0}
+        key1: {r: 0.169412, g: 0.517647, b: 0.894118, a: 1}
+        key2: {r: 0.079059, g: 0.241569, b: 0.417255, a: 1}
+        key3: {r: 0.079059, g: 0.241569, b: 0.417255, a: 0}
+        key4: {r: 0.116667, g: 0.236667, b: 0.67, a: 0}
+        key5: {r: 0.116667, g: 0.236667, b: 0.67, a: 0}
         key6: {r: 0, g: 0, b: 0, a: 0}
         key7: {r: 0, g: 0, b: 0, a: 0}
         ctime0: 0
@@ -4076,8 +4076,8 @@ ParticleSystem:
         m_Mode: 0
         m_NumColorKeys: 5
         m_NumAlphaKeys: 4
-      minColor: {r: 1, g: 1, b: 1, a: 1}
-      maxColor: {r: 1, g: 1, b: 1, a: 1}
+      minColor: {r: 0.75, g: 0.95, b: 1, a: 1}
+      maxColor: {r: 0.75, g: 0.95, b: 1, a: 1}
   UVModule:
     enabled: 0
     frameOverTime:
@@ -5092,8 +5092,8 @@ ParticleSystem:
       minMaxState: 1
       maxGradient:
         serializedVersion: 2
-        key0: {r: 1, g: 1, b: 1, a: 1}
-        key1: {r: 1, g: 1, b: 1, a: 1}
+        key0: {r: 0.75, g: 0.95, b: 1, a: 1}
+        key1: {r: 0.75, g: 0.95, b: 1, a: 1}
         key2: {r: 0, g: 0, b: 0, a: 0}
         key3: {r: 0, g: 0, b: 0, a: 0}
         key4: {r: 0, g: 0, b: 0, a: 0}
@@ -5121,8 +5121,8 @@ ParticleSystem:
         m_NumAlphaKeys: 2
       minGradient:
         serializedVersion: 2
-        key0: {r: 1, g: 1, b: 1, a: 1}
-        key1: {r: 1, g: 1, b: 1, a: 1}
+        key0: {r: 0.75, g: 0.95, b: 1, a: 1}
+        key1: {r: 0.75, g: 0.95, b: 1, a: 1}
         key2: {r: 0, g: 0, b: 0, a: 0}
         key3: {r: 0, g: 0, b: 0, a: 0}
         key4: {r: 0, g: 0, b: 0, a: 0}
@@ -5148,8 +5148,8 @@ ParticleSystem:
         m_Mode: 0
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
-      minColor: {r: 1, g: 1, b: 1, a: 1}
-      maxColor: {r: 1, g: 1, b: 1, a: 1}
+      minColor: {r: 0.75, g: 0.95, b: 1, a: 1}
+      maxColor: {r: 0.75, g: 0.95, b: 1, a: 1}
     range: {x: 0, y: 1}
   CollisionModule:
     enabled: 0
@@ -5452,8 +5452,8 @@ ParticleSystem:
       minMaxState: 0
       maxGradient:
         serializedVersion: 2
-        key0: {r: 1, g: 1, b: 1, a: 1}
-        key1: {r: 1, g: 1, b: 1, a: 1}
+        key0: {r: 0.75, g: 0.95, b: 1, a: 1}
+        key1: {r: 0.75, g: 0.95, b: 1, a: 1}
         key2: {r: 0, g: 0, b: 0, a: 0}
         key3: {r: 0, g: 0, b: 0, a: 0}
         key4: {r: 0, g: 0, b: 0, a: 0}
@@ -5481,8 +5481,8 @@ ParticleSystem:
         m_NumAlphaKeys: 2
       minGradient:
         serializedVersion: 2
-        key0: {r: 1, g: 1, b: 1, a: 1}
-        key1: {r: 1, g: 1, b: 1, a: 1}
+        key0: {r: 0.75, g: 0.95, b: 1, a: 1}
+        key1: {r: 0.75, g: 0.95, b: 1, a: 1}
         key2: {r: 0, g: 0, b: 0, a: 0}
         key3: {r: 0, g: 0, b: 0, a: 0}
         key4: {r: 0, g: 0, b: 0, a: 0}
@@ -5508,8 +5508,8 @@ ParticleSystem:
         m_Mode: 0
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
-      minColor: {r: 1, g: 1, b: 1, a: 1}
-      maxColor: {r: 1, g: 1, b: 1, a: 1}
+      minColor: {r: 0.75, g: 0.95, b: 1, a: 1}
+      maxColor: {r: 0.75, g: 0.95, b: 1, a: 1}
     widthOverTrail:
       minMaxState: 0
       scalar: 1
@@ -5554,8 +5554,8 @@ ParticleSystem:
       minMaxState: 0
       maxGradient:
         serializedVersion: 2
-        key0: {r: 1, g: 1, b: 1, a: 1}
-        key1: {r: 1, g: 1, b: 1, a: 1}
+        key0: {r: 0.75, g: 0.95, b: 1, a: 1}
+        key1: {r: 0.75, g: 0.95, b: 1, a: 1}
         key2: {r: 0, g: 0, b: 0, a: 0}
         key3: {r: 0, g: 0, b: 0, a: 0}
         key4: {r: 0, g: 0, b: 0, a: 0}
@@ -5583,8 +5583,8 @@ ParticleSystem:
         m_NumAlphaKeys: 2
       minGradient:
         serializedVersion: 2
-        key0: {r: 1, g: 1, b: 1, a: 1}
-        key1: {r: 1, g: 1, b: 1, a: 1}
+        key0: {r: 0.75, g: 0.95, b: 1, a: 1}
+        key1: {r: 0.75, g: 0.95, b: 1, a: 1}
         key2: {r: 0, g: 0, b: 0, a: 0}
         key3: {r: 0, g: 0, b: 0, a: 0}
         key4: {r: 0, g: 0, b: 0, a: 0}
@@ -5610,8 +5610,8 @@ ParticleSystem:
         m_Mode: 0
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
-      minColor: {r: 1, g: 1, b: 1, a: 1}
-      maxColor: {r: 1, g: 1, b: 1, a: 1}
+      minColor: {r: 0.75, g: 0.95, b: 1, a: 1}
+      maxColor: {r: 0.75, g: 0.95, b: 1, a: 1}
   CustomDataModule:
     enabled: 0
     mode0: 0
@@ -5621,8 +5621,8 @@ ParticleSystem:
       minMaxState: 0
       maxGradient:
         serializedVersion: 2
-        key0: {r: 1, g: 1, b: 1, a: 1}
-        key1: {r: 1, g: 1, b: 1, a: 1}
+        key0: {r: 0.75, g: 0.95, b: 1, a: 1}
+        key1: {r: 0.75, g: 0.95, b: 1, a: 1}
         key2: {r: 0, g: 0, b: 0, a: 0}
         key3: {r: 0, g: 0, b: 0, a: 0}
         key4: {r: 0, g: 0, b: 0, a: 0}
@@ -5650,8 +5650,8 @@ ParticleSystem:
         m_NumAlphaKeys: 2
       minGradient:
         serializedVersion: 2
-        key0: {r: 1, g: 1, b: 1, a: 1}
-        key1: {r: 1, g: 1, b: 1, a: 1}
+        key0: {r: 0.75, g: 0.95, b: 1, a: 1}
+        key1: {r: 0.75, g: 0.95, b: 1, a: 1}
         key2: {r: 0, g: 0, b: 0, a: 0}
         key3: {r: 0, g: 0, b: 0, a: 0}
         key4: {r: 0, g: 0, b: 0, a: 0}
@@ -5677,8 +5677,8 @@ ParticleSystem:
         m_Mode: 0
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
-      minColor: {r: 1, g: 1, b: 1, a: 1}
-      maxColor: {r: 1, g: 1, b: 1, a: 1}
+      minColor: {r: 0.75, g: 0.95, b: 1, a: 1}
+      maxColor: {r: 0.75, g: 0.95, b: 1, a: 1}
     vector0_0:
       minMaxState: 0
       scalar: 0
@@ -5842,8 +5842,8 @@ ParticleSystem:
       minMaxState: 0
       maxGradient:
         serializedVersion: 2
-        key0: {r: 1, g: 1, b: 1, a: 1}
-        key1: {r: 1, g: 1, b: 1, a: 1}
+        key0: {r: 0.75, g: 0.95, b: 1, a: 1}
+        key1: {r: 0.75, g: 0.95, b: 1, a: 1}
         key2: {r: 0, g: 0, b: 0, a: 0}
         key3: {r: 0, g: 0, b: 0, a: 0}
         key4: {r: 0, g: 0, b: 0, a: 0}
@@ -5871,8 +5871,8 @@ ParticleSystem:
         m_NumAlphaKeys: 2
       minGradient:
         serializedVersion: 2
-        key0: {r: 1, g: 1, b: 1, a: 1}
-        key1: {r: 1, g: 1, b: 1, a: 1}
+        key0: {r: 0.75, g: 0.95, b: 1, a: 1}
+        key1: {r: 0.75, g: 0.95, b: 1, a: 1}
         key2: {r: 0, g: 0, b: 0, a: 0}
         key3: {r: 0, g: 0, b: 0, a: 0}
         key4: {r: 0, g: 0, b: 0, a: 0}
@@ -5898,8 +5898,8 @@ ParticleSystem:
         m_Mode: 0
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
-      minColor: {r: 1, g: 1, b: 1, a: 1}
-      maxColor: {r: 1, g: 1, b: 1, a: 1}
+      minColor: {r: 0.75, g: 0.95, b: 1, a: 1}
+      maxColor: {r: 0.75, g: 0.95, b: 1, a: 1}
     vector1_0:
       minMaxState: 0
       scalar: 0
@@ -6174,8 +6174,8 @@ ParticleSystem:
       minMaxState: 0
       maxGradient:
         serializedVersion: 2
-        key0: {r: 1, g: 1, b: 1, a: 1}
-        key1: {r: 1, g: 1, b: 1, a: 1}
+        key0: {r: 0.75, g: 0.95, b: 1, a: 1}
+        key1: {r: 0.75, g: 0.95, b: 1, a: 1}
         key2: {r: 0, g: 0, b: 0, a: 0}
         key3: {r: 0, g: 0, b: 0, a: 0}
         key4: {r: 0, g: 0, b: 0, a: 0}
@@ -6203,8 +6203,8 @@ ParticleSystem:
         m_NumAlphaKeys: 2
       minGradient:
         serializedVersion: 2
-        key0: {r: 1, g: 1, b: 1, a: 1}
-        key1: {r: 1, g: 1, b: 1, a: 1}
+        key0: {r: 0.75, g: 0.95, b: 1, a: 1}
+        key1: {r: 0.75, g: 0.95, b: 1, a: 1}
         key2: {r: 0, g: 0, b: 0, a: 0}
         key3: {r: 0, g: 0, b: 0, a: 0}
         key4: {r: 0, g: 0, b: 0, a: 0}
@@ -6230,8 +6230,8 @@ ParticleSystem:
         m_Mode: 0
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
-      minColor: {r: 1, g: 1, b: 1, a: 1}
-      maxColor: {r: 0.8, g: 0.5254902, b: 1, a: 0.5019608}
+      minColor: {r: 0.75, g: 0.95, b: 1, a: 1}
+      maxColor: {r: 0.3, g: 0.351373, b: 0.95, a: 0.5019608}
     startSize:
       minMaxState: 3
       scalar: 1
@@ -6921,8 +6921,8 @@ ParticleSystem:
       minMaxState: 1
       maxGradient:
         serializedVersion: 2
-        key0: {r: 1, g: 1, b: 1, a: 1}
-        key1: {r: 1, g: 1, b: 1, a: 1}
+        key0: {r: 0.75, g: 0.95, b: 1, a: 1}
+        key1: {r: 0.75, g: 0.95, b: 1, a: 1}
         key2: {r: 0, g: 0, b: 0, a: 0}
         key3: {r: 0, g: 0, b: 0, a: 0}
         key4: {r: 0, g: 0, b: 0, a: 0}
@@ -6950,8 +6950,8 @@ ParticleSystem:
         m_NumAlphaKeys: 3
       minGradient:
         serializedVersion: 2
-        key0: {r: 1, g: 1, b: 1, a: 1}
-        key1: {r: 1, g: 1, b: 1, a: 1}
+        key0: {r: 0.75, g: 0.95, b: 1, a: 1}
+        key1: {r: 0.75, g: 0.95, b: 1, a: 1}
         key2: {r: 0, g: 0, b: 0, a: 0}
         key3: {r: 0, g: 0, b: 0, a: 0}
         key4: {r: 0, g: 0, b: 0, a: 0}
@@ -6977,8 +6977,8 @@ ParticleSystem:
         m_Mode: 0
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
-      minColor: {r: 1, g: 1, b: 1, a: 1}
-      maxColor: {r: 1, g: 1, b: 1, a: 1}
+      minColor: {r: 0.75, g: 0.95, b: 1, a: 1}
+      maxColor: {r: 0.75, g: 0.95, b: 1, a: 1}
   UVModule:
     enabled: 0
     frameOverTime:
@@ -8041,8 +8041,8 @@ ParticleSystem:
       minMaxState: 1
       maxGradient:
         serializedVersion: 2
-        key0: {r: 1, g: 1, b: 1, a: 1}
-        key1: {r: 1, g: 1, b: 1, a: 1}
+        key0: {r: 0.75, g: 0.95, b: 1, a: 1}
+        key1: {r: 0.75, g: 0.95, b: 1, a: 1}
         key2: {r: 0, g: 0, b: 0, a: 0}
         key3: {r: 0, g: 0, b: 0, a: 0}
         key4: {r: 0, g: 0, b: 0, a: 0}
@@ -8070,8 +8070,8 @@ ParticleSystem:
         m_NumAlphaKeys: 2
       minGradient:
         serializedVersion: 2
-        key0: {r: 1, g: 1, b: 1, a: 1}
-        key1: {r: 1, g: 1, b: 1, a: 1}
+        key0: {r: 0.75, g: 0.95, b: 1, a: 1}
+        key1: {r: 0.75, g: 0.95, b: 1, a: 1}
         key2: {r: 0, g: 0, b: 0, a: 0}
         key3: {r: 0, g: 0, b: 0, a: 0}
         key4: {r: 0, g: 0, b: 0, a: 0}
@@ -8097,8 +8097,8 @@ ParticleSystem:
         m_Mode: 0
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
-      minColor: {r: 1, g: 1, b: 1, a: 1}
-      maxColor: {r: 1, g: 1, b: 1, a: 1}
+      minColor: {r: 0.75, g: 0.95, b: 1, a: 1}
+      maxColor: {r: 0.75, g: 0.95, b: 1, a: 1}
     range: {x: 0, y: 1}
   CollisionModule:
     enabled: 0
@@ -8401,8 +8401,8 @@ ParticleSystem:
       minMaxState: 0
       maxGradient:
         serializedVersion: 2
-        key0: {r: 1, g: 1, b: 1, a: 1}
-        key1: {r: 1, g: 1, b: 1, a: 1}
+        key0: {r: 0.75, g: 0.95, b: 1, a: 1}
+        key1: {r: 0.75, g: 0.95, b: 1, a: 1}
         key2: {r: 0, g: 0, b: 0, a: 0}
         key3: {r: 0, g: 0, b: 0, a: 0}
         key4: {r: 0, g: 0, b: 0, a: 0}
@@ -8430,8 +8430,8 @@ ParticleSystem:
         m_NumAlphaKeys: 2
       minGradient:
         serializedVersion: 2
-        key0: {r: 1, g: 1, b: 1, a: 1}
-        key1: {r: 1, g: 1, b: 1, a: 1}
+        key0: {r: 0.75, g: 0.95, b: 1, a: 1}
+        key1: {r: 0.75, g: 0.95, b: 1, a: 1}
         key2: {r: 0, g: 0, b: 0, a: 0}
         key3: {r: 0, g: 0, b: 0, a: 0}
         key4: {r: 0, g: 0, b: 0, a: 0}
@@ -8457,8 +8457,8 @@ ParticleSystem:
         m_Mode: 0
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
-      minColor: {r: 1, g: 1, b: 1, a: 1}
-      maxColor: {r: 1, g: 1, b: 1, a: 1}
+      minColor: {r: 0.75, g: 0.95, b: 1, a: 1}
+      maxColor: {r: 0.75, g: 0.95, b: 1, a: 1}
     widthOverTrail:
       minMaxState: 0
       scalar: 1
@@ -8503,8 +8503,8 @@ ParticleSystem:
       minMaxState: 0
       maxGradient:
         serializedVersion: 2
-        key0: {r: 1, g: 1, b: 1, a: 1}
-        key1: {r: 1, g: 1, b: 1, a: 1}
+        key0: {r: 0.75, g: 0.95, b: 1, a: 1}
+        key1: {r: 0.75, g: 0.95, b: 1, a: 1}
         key2: {r: 0, g: 0, b: 0, a: 0}
         key3: {r: 0, g: 0, b: 0, a: 0}
         key4: {r: 0, g: 0, b: 0, a: 0}
@@ -8532,8 +8532,8 @@ ParticleSystem:
         m_NumAlphaKeys: 2
       minGradient:
         serializedVersion: 2
-        key0: {r: 1, g: 1, b: 1, a: 1}
-        key1: {r: 1, g: 1, b: 1, a: 1}
+        key0: {r: 0.75, g: 0.95, b: 1, a: 1}
+        key1: {r: 0.75, g: 0.95, b: 1, a: 1}
         key2: {r: 0, g: 0, b: 0, a: 0}
         key3: {r: 0, g: 0, b: 0, a: 0}
         key4: {r: 0, g: 0, b: 0, a: 0}
@@ -8559,8 +8559,8 @@ ParticleSystem:
         m_Mode: 0
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
-      minColor: {r: 1, g: 1, b: 1, a: 1}
-      maxColor: {r: 1, g: 1, b: 1, a: 1}
+      minColor: {r: 0.75, g: 0.95, b: 1, a: 1}
+      maxColor: {r: 0.75, g: 0.95, b: 1, a: 1}
   CustomDataModule:
     enabled: 0
     mode0: 0
@@ -8570,8 +8570,8 @@ ParticleSystem:
       minMaxState: 0
       maxGradient:
         serializedVersion: 2
-        key0: {r: 1, g: 1, b: 1, a: 1}
-        key1: {r: 1, g: 1, b: 1, a: 1}
+        key0: {r: 0.75, g: 0.95, b: 1, a: 1}
+        key1: {r: 0.75, g: 0.95, b: 1, a: 1}
         key2: {r: 0, g: 0, b: 0, a: 0}
         key3: {r: 0, g: 0, b: 0, a: 0}
         key4: {r: 0, g: 0, b: 0, a: 0}
@@ -8599,8 +8599,8 @@ ParticleSystem:
         m_NumAlphaKeys: 2
       minGradient:
         serializedVersion: 2
-        key0: {r: 1, g: 1, b: 1, a: 1}
-        key1: {r: 1, g: 1, b: 1, a: 1}
+        key0: {r: 0.75, g: 0.95, b: 1, a: 1}
+        key1: {r: 0.75, g: 0.95, b: 1, a: 1}
         key2: {r: 0, g: 0, b: 0, a: 0}
         key3: {r: 0, g: 0, b: 0, a: 0}
         key4: {r: 0, g: 0, b: 0, a: 0}
@@ -8626,8 +8626,8 @@ ParticleSystem:
         m_Mode: 0
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
-      minColor: {r: 1, g: 1, b: 1, a: 1}
-      maxColor: {r: 1, g: 1, b: 1, a: 1}
+      minColor: {r: 0.75, g: 0.95, b: 1, a: 1}
+      maxColor: {r: 0.75, g: 0.95, b: 1, a: 1}
     vector0_0:
       minMaxState: 0
       scalar: 0
@@ -8791,8 +8791,8 @@ ParticleSystem:
       minMaxState: 0
       maxGradient:
         serializedVersion: 2
-        key0: {r: 1, g: 1, b: 1, a: 1}
-        key1: {r: 1, g: 1, b: 1, a: 1}
+        key0: {r: 0.75, g: 0.95, b: 1, a: 1}
+        key1: {r: 0.75, g: 0.95, b: 1, a: 1}
         key2: {r: 0, g: 0, b: 0, a: 0}
         key3: {r: 0, g: 0, b: 0, a: 0}
         key4: {r: 0, g: 0, b: 0, a: 0}
@@ -8820,8 +8820,8 @@ ParticleSystem:
         m_NumAlphaKeys: 2
       minGradient:
         serializedVersion: 2
-        key0: {r: 1, g: 1, b: 1, a: 1}
-        key1: {r: 1, g: 1, b: 1, a: 1}
+        key0: {r: 0.75, g: 0.95, b: 1, a: 1}
+        key1: {r: 0.75, g: 0.95, b: 1, a: 1}
         key2: {r: 0, g: 0, b: 0, a: 0}
         key3: {r: 0, g: 0, b: 0, a: 0}
         key4: {r: 0, g: 0, b: 0, a: 0}
@@ -8847,8 +8847,8 @@ ParticleSystem:
         m_Mode: 0
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
-      minColor: {r: 1, g: 1, b: 1, a: 1}
-      maxColor: {r: 1, g: 1, b: 1, a: 1}
+      minColor: {r: 0.75, g: 0.95, b: 1, a: 1}
+      maxColor: {r: 0.75, g: 0.95, b: 1, a: 1}
     vector1_0:
       minMaxState: 0
       scalar: 0
@@ -9123,8 +9123,8 @@ ParticleSystem:
       minMaxState: 0
       maxGradient:
         serializedVersion: 2
-        key0: {r: 1, g: 1, b: 1, a: 1}
-        key1: {r: 1, g: 1, b: 1, a: 1}
+        key0: {r: 0.75, g: 0.95, b: 1, a: 1}
+        key1: {r: 0.75, g: 0.95, b: 1, a: 1}
         key2: {r: 0, g: 0, b: 0, a: 0}
         key3: {r: 0, g: 0, b: 0, a: 0}
         key4: {r: 0, g: 0, b: 0, a: 0}
@@ -9152,8 +9152,8 @@ ParticleSystem:
         m_NumAlphaKeys: 2
       minGradient:
         serializedVersion: 2
-        key0: {r: 1, g: 1, b: 1, a: 1}
-        key1: {r: 1, g: 1, b: 1, a: 1}
+        key0: {r: 0.75, g: 0.95, b: 1, a: 1}
+        key1: {r: 0.75, g: 0.95, b: 1, a: 1}
         key2: {r: 0, g: 0, b: 0, a: 0}
         key3: {r: 0, g: 0, b: 0, a: 0}
         key4: {r: 0, g: 0, b: 0, a: 0}
@@ -9179,8 +9179,8 @@ ParticleSystem:
         m_Mode: 0
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
-      minColor: {r: 1, g: 1, b: 1, a: 1}
-      maxColor: {r: 1, g: 1, b: 1, a: 0.8784314}
+      minColor: {r: 0.75, g: 0.95, b: 1, a: 1}
+      maxColor: {r: 0.75, g: 0.95, b: 1, a: 0.8784314}
     startSize:
       minMaxState: 3
       scalar: 0.9
@@ -9888,12 +9888,12 @@ ParticleSystem:
       minMaxState: 1
       maxGradient:
         serializedVersion: 2
-        key0: {r: 0.627451, g: 0.73333335, b: 1, a: 1}
-        key1: {r: 0.32156864, g: 0, b: 0.9411765, a: 1}
-        key2: {r: 0.22352941, g: 0, b: 0.4392157, a: 0}
-        key3: {r: 0.06666667, g: 0.06666667, b: 0.06666667, a: 0}
-        key4: {r: 0.06666667, g: 0.06666667, b: 0.06666667, a: 0}
-        key5: {r: 0.06666667, g: 0.06666667, b: 0.06666667, a: 0}
+        key0: {r: 0.256863, g: 0.403333, b: 0.95, a: 1}
+        key1: {r: 0.180392, g: 0.22, b: 0.932353, a: 1}
+        key2: {r: 0.155882, g: 0.22, b: 0.781765, a: 0}
+        key3: {r: 0.116667, g: 0.236667, b: 0.67, a: 0}
+        key4: {r: 0.116667, g: 0.236667, b: 0.67, a: 0}
+        key5: {r: 0.116667, g: 0.236667, b: 0.67, a: 0}
         key6: {r: 0, g: 0, b: 0, a: 0}
         key7: {r: 0, g: 0, b: 0, a: 0}
         ctime0: 0
@@ -9917,12 +9917,12 @@ ParticleSystem:
         m_NumAlphaKeys: 3
       minGradient:
         serializedVersion: 2
-        key0: {r: 1, g: 0.8862745, b: 0.627451, a: 0}
-        key1: {r: 0.9411765, g: 0.6509804, b: 0, a: 1}
-        key2: {r: 0.4392157, g: 0, b: 0, a: 1}
-        key3: {r: 0.4392157, g: 0, b: 0, a: 0}
-        key4: {r: 0.06666667, g: 0.06666667, b: 0.06666667, a: 0}
-        key5: {r: 0.06666667, g: 0.06666667, b: 0.06666667, a: 0}
+        key0: {r: 0.18, g: 0.55, b: 0.95, a: 0}
+        key1: {r: 0.169412, g: 0.517647, b: 0.894118, a: 1}
+        key2: {r: 0.079059, g: 0.241569, b: 0.417255, a: 1}
+        key3: {r: 0.079059, g: 0.241569, b: 0.417255, a: 0}
+        key4: {r: 0.116667, g: 0.236667, b: 0.67, a: 0}
+        key5: {r: 0.116667, g: 0.236667, b: 0.67, a: 0}
         key6: {r: 0, g: 0, b: 0, a: 0}
         key7: {r: 0, g: 0, b: 0, a: 0}
         ctime0: 0
@@ -9944,8 +9944,8 @@ ParticleSystem:
         m_Mode: 0
         m_NumColorKeys: 5
         m_NumAlphaKeys: 4
-      minColor: {r: 1, g: 1, b: 1, a: 1}
-      maxColor: {r: 1, g: 1, b: 1, a: 1}
+      minColor: {r: 0.75, g: 0.95, b: 1, a: 1}
+      maxColor: {r: 0.75, g: 0.95, b: 1, a: 1}
   UVModule:
     enabled: 0
     frameOverTime:
@@ -10978,8 +10978,8 @@ ParticleSystem:
       minMaxState: 1
       maxGradient:
         serializedVersion: 2
-        key0: {r: 1, g: 1, b: 1, a: 1}
-        key1: {r: 1, g: 1, b: 1, a: 1}
+        key0: {r: 0.75, g: 0.95, b: 1, a: 1}
+        key1: {r: 0.75, g: 0.95, b: 1, a: 1}
         key2: {r: 0, g: 0, b: 0, a: 0}
         key3: {r: 0, g: 0, b: 0, a: 0}
         key4: {r: 0, g: 0, b: 0, a: 0}
@@ -11007,8 +11007,8 @@ ParticleSystem:
         m_NumAlphaKeys: 2
       minGradient:
         serializedVersion: 2
-        key0: {r: 1, g: 1, b: 1, a: 1}
-        key1: {r: 1, g: 1, b: 1, a: 1}
+        key0: {r: 0.75, g: 0.95, b: 1, a: 1}
+        key1: {r: 0.75, g: 0.95, b: 1, a: 1}
         key2: {r: 0, g: 0, b: 0, a: 0}
         key3: {r: 0, g: 0, b: 0, a: 0}
         key4: {r: 0, g: 0, b: 0, a: 0}
@@ -11034,8 +11034,8 @@ ParticleSystem:
         m_Mode: 0
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
-      minColor: {r: 1, g: 1, b: 1, a: 1}
-      maxColor: {r: 1, g: 1, b: 1, a: 1}
+      minColor: {r: 0.75, g: 0.95, b: 1, a: 1}
+      maxColor: {r: 0.75, g: 0.95, b: 1, a: 1}
     range: {x: 0, y: 1}
   CollisionModule:
     enabled: 0
@@ -11338,8 +11338,8 @@ ParticleSystem:
       minMaxState: 0
       maxGradient:
         serializedVersion: 2
-        key0: {r: 1, g: 1, b: 1, a: 1}
-        key1: {r: 1, g: 1, b: 1, a: 1}
+        key0: {r: 0.75, g: 0.95, b: 1, a: 1}
+        key1: {r: 0.75, g: 0.95, b: 1, a: 1}
         key2: {r: 0, g: 0, b: 0, a: 0}
         key3: {r: 0, g: 0, b: 0, a: 0}
         key4: {r: 0, g: 0, b: 0, a: 0}
@@ -11367,8 +11367,8 @@ ParticleSystem:
         m_NumAlphaKeys: 2
       minGradient:
         serializedVersion: 2
-        key0: {r: 1, g: 1, b: 1, a: 1}
-        key1: {r: 1, g: 1, b: 1, a: 1}
+        key0: {r: 0.75, g: 0.95, b: 1, a: 1}
+        key1: {r: 0.75, g: 0.95, b: 1, a: 1}
         key2: {r: 0, g: 0, b: 0, a: 0}
         key3: {r: 0, g: 0, b: 0, a: 0}
         key4: {r: 0, g: 0, b: 0, a: 0}
@@ -11394,8 +11394,8 @@ ParticleSystem:
         m_Mode: 0
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
-      minColor: {r: 1, g: 1, b: 1, a: 1}
-      maxColor: {r: 1, g: 1, b: 1, a: 1}
+      minColor: {r: 0.75, g: 0.95, b: 1, a: 1}
+      maxColor: {r: 0.75, g: 0.95, b: 1, a: 1}
     widthOverTrail:
       minMaxState: 0
       scalar: 1
@@ -11440,8 +11440,8 @@ ParticleSystem:
       minMaxState: 0
       maxGradient:
         serializedVersion: 2
-        key0: {r: 1, g: 1, b: 1, a: 1}
-        key1: {r: 1, g: 1, b: 1, a: 1}
+        key0: {r: 0.75, g: 0.95, b: 1, a: 1}
+        key1: {r: 0.75, g: 0.95, b: 1, a: 1}
         key2: {r: 0, g: 0, b: 0, a: 0}
         key3: {r: 0, g: 0, b: 0, a: 0}
         key4: {r: 0, g: 0, b: 0, a: 0}
@@ -11469,8 +11469,8 @@ ParticleSystem:
         m_NumAlphaKeys: 2
       minGradient:
         serializedVersion: 2
-        key0: {r: 1, g: 1, b: 1, a: 1}
-        key1: {r: 1, g: 1, b: 1, a: 1}
+        key0: {r: 0.75, g: 0.95, b: 1, a: 1}
+        key1: {r: 0.75, g: 0.95, b: 1, a: 1}
         key2: {r: 0, g: 0, b: 0, a: 0}
         key3: {r: 0, g: 0, b: 0, a: 0}
         key4: {r: 0, g: 0, b: 0, a: 0}
@@ -11496,8 +11496,8 @@ ParticleSystem:
         m_Mode: 0
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
-      minColor: {r: 1, g: 1, b: 1, a: 1}
-      maxColor: {r: 1, g: 1, b: 1, a: 1}
+      minColor: {r: 0.75, g: 0.95, b: 1, a: 1}
+      maxColor: {r: 0.75, g: 0.95, b: 1, a: 1}
   CustomDataModule:
     enabled: 0
     mode0: 0
@@ -11507,8 +11507,8 @@ ParticleSystem:
       minMaxState: 0
       maxGradient:
         serializedVersion: 2
-        key0: {r: 1, g: 1, b: 1, a: 1}
-        key1: {r: 1, g: 1, b: 1, a: 1}
+        key0: {r: 0.75, g: 0.95, b: 1, a: 1}
+        key1: {r: 0.75, g: 0.95, b: 1, a: 1}
         key2: {r: 0, g: 0, b: 0, a: 0}
         key3: {r: 0, g: 0, b: 0, a: 0}
         key4: {r: 0, g: 0, b: 0, a: 0}
@@ -11536,8 +11536,8 @@ ParticleSystem:
         m_NumAlphaKeys: 2
       minGradient:
         serializedVersion: 2
-        key0: {r: 1, g: 1, b: 1, a: 1}
-        key1: {r: 1, g: 1, b: 1, a: 1}
+        key0: {r: 0.75, g: 0.95, b: 1, a: 1}
+        key1: {r: 0.75, g: 0.95, b: 1, a: 1}
         key2: {r: 0, g: 0, b: 0, a: 0}
         key3: {r: 0, g: 0, b: 0, a: 0}
         key4: {r: 0, g: 0, b: 0, a: 0}
@@ -11563,8 +11563,8 @@ ParticleSystem:
         m_Mode: 0
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
-      minColor: {r: 1, g: 1, b: 1, a: 1}
-      maxColor: {r: 1, g: 1, b: 1, a: 1}
+      minColor: {r: 0.75, g: 0.95, b: 1, a: 1}
+      maxColor: {r: 0.75, g: 0.95, b: 1, a: 1}
     vector0_0:
       minMaxState: 0
       scalar: 0
@@ -11728,8 +11728,8 @@ ParticleSystem:
       minMaxState: 0
       maxGradient:
         serializedVersion: 2
-        key0: {r: 1, g: 1, b: 1, a: 1}
-        key1: {r: 1, g: 1, b: 1, a: 1}
+        key0: {r: 0.75, g: 0.95, b: 1, a: 1}
+        key1: {r: 0.75, g: 0.95, b: 1, a: 1}
         key2: {r: 0, g: 0, b: 0, a: 0}
         key3: {r: 0, g: 0, b: 0, a: 0}
         key4: {r: 0, g: 0, b: 0, a: 0}
@@ -11757,8 +11757,8 @@ ParticleSystem:
         m_NumAlphaKeys: 2
       minGradient:
         serializedVersion: 2
-        key0: {r: 1, g: 1, b: 1, a: 1}
-        key1: {r: 1, g: 1, b: 1, a: 1}
+        key0: {r: 0.75, g: 0.95, b: 1, a: 1}
+        key1: {r: 0.75, g: 0.95, b: 1, a: 1}
         key2: {r: 0, g: 0, b: 0, a: 0}
         key3: {r: 0, g: 0, b: 0, a: 0}
         key4: {r: 0, g: 0, b: 0, a: 0}
@@ -11784,8 +11784,8 @@ ParticleSystem:
         m_Mode: 0
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
-      minColor: {r: 1, g: 1, b: 1, a: 1}
-      maxColor: {r: 1, g: 1, b: 1, a: 1}
+      minColor: {r: 0.75, g: 0.95, b: 1, a: 1}
+      maxColor: {r: 0.75, g: 0.95, b: 1, a: 1}
     vector1_0:
       minMaxState: 0
       scalar: 0

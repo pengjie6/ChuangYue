@@ -4,7 +4,7 @@ using UnityEngine;
 
 /// <summary>
 /// 主题化工具：把游戏里的 3D 钞票模型（money.fbx / money2.fbx）替换为程序化生成的星星网格，
-/// 并使用金色发光材质，配合《云间收集星光》的"收集星光"设定。
+/// 并使用金色发光材质，配合《探索星空之地》的"收集星尘"设定。
 /// 全程本地生成，不依赖任何外部资源。
 /// </summary>
 public static class StarifyMoneyTool
@@ -20,7 +20,7 @@ public static class StarifyMoneyTool
         "Assets/Prefabs/Money Fall.prefab"
     };
 
-    [MenuItem("Tools/星光改造/把钞票模型替换成星星")]
+    [MenuItem("Tools/星尘改造/把钞票模型替换成星球碎片")]
     public static void Run()
     {
         EnsureFolder(MeshDir);

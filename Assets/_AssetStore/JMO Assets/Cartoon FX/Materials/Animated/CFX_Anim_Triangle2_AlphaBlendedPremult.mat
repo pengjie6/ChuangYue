@@ -24,5 +24,5 @@ Material:
     m_Floats:
     - _InvFade: 0.5537313
     m_Colors:
-    - _Color: {r: 1, g: 1, b: 1, a: 1}
-    - _TintColor: {r: 0.42537314, g: 0.42537314, b: 0.42537314, a: 0.5019608}
+    - _Color: {r: 0.75, g: 0.95, b: 1, a: 1}
+    - _TintColor: {r: 0.206343, g: 0.326343, b: 0.777612, a: 0.5019608}

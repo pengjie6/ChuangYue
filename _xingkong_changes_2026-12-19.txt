@@ -1,0 +1,204 @@
+探索星空之地 · 换皮变更记录
+日期：2026-12-19
+工程：D:/unitystudy/project/balloonMan
+
+【Git 状态】
+- 未执行任何 git 命令。
+- 读取 .git/HEAD 确认当前检出分支已是 refs/heads/探索星空之地（用户说明从「云间收集星光」拉出）。
+- 未推送 git。
+
+【备份】
+- 路径：_Backup/探索星空之地_换皮前_20261219_141924/
+- 内容：Assets/、ProjectSettings/ 完整副本，共 6819 个文件。
+- 基线哈希：_Backup/探索星空之地_换皮前_20261219_141924/_manifest_before.txt
+- 生图日志：_Backup/探索星空之地_换皮前_20261219_141924/_image_gen_log.txt
+
+【用户确认的决策】
+1. Art/Textures 按实际 15 张处理（14 PNG + SphereAlbedo.tif）。
+2. AdSDK 21 张中仅豁免 ima1.png（工程内无 ima2.png），其余 20 张换皮。
+3. 允许改 2 个 .cs 的文案字符串，因此 .cs diff 非零；验收以该选择为准。
+4. Cartoon FX 仅改颜色数值，位于 _AssetStore/JMO Assets/Cartoon FX，其他 _AssetStore 内容不动。
+
+【改动汇总】共 232 个文件
+1. 美术图片 97 张（同名同尺寸覆盖）
+   - Assets/Art/Sprites/UI：29 张
+   - Assets/Art/Sprites 根：26 张
+   - Assets/Art/Textures：15 张（含 .tif）
+   - Assets/AdSDK/AdSDK/Resources：20 张（ima1.png 豁免）
+   - Assets/Plugins/ByteGame/com.bytedance.starksdk/Icons：7 张
+   - ProjectSettings 应用图标：当前仅引用 Assets/Art/Sprites/New_Icon_BlowUp_ATM.png（512×512），已按深空徽章风格覆盖；未新增图标文件。
+   - 生图方式：优先 Pollinations，2 张成功；触发限流后 95 张由本地 PIL 绘制。4 个徽标类图片（Logo_in_game.png、gamelogo.png、New_Banner_BlowUp_ATM.png、AdSDK logo.png）用 DroidSansFallback.ttf 叠加「探索星空之地」并居中适配。
+   - 所有 RGBA 图片均恢复并使用备份原图的 alpha 通道，轮廓/帧轮廓保持一致；未改动画帧数。
+
+2. 文案与配置 8 个文件
+   - ProjectSettings/ProjectSettings.asset：productName 由「云间收集星光」改为「探索星空之地」（转义 Unicode）。
+   - Assets/Scenes/Loading.unity:645：「云间收集星光」→「探索星空之地」
+   - Assets/Prefabs/UI/MainMenu.prefab:2816、Assets/Prefabs/UI/Panels/Menu Panel.prefab:599：「踏入云间」→「踏入星云」
+   - Assets/Prefabs/UI/Panels/Lost Panel.prefab:592：「星光散落」→「星尘散落」
+   - Assets/Prefabs/UI/Panels/Win Panel.prefab:182：「星光满载！」→「星尘满载！」
+   - Assets/Editor/StarifyMoneyTool.cs：2 处文案字符串（游戏名、收集星光、菜单项文案）
+   - Assets/Scripts/UI/AdSkipLevelButton.cs：2 处注释文案（星光→星尘）
+   - 其他文案（拾光、启程、收取、看广告跳过本关、数字）保持不动。
+
+3. Cartoon FX 颜色 127 个文件
+   - 范围：Assets/_AssetStore/JMO Assets/Cartoon FX 下的 .mat 与 .prefab。
+   - 共 21501 个颜色块由暖色改为深空蓝/星紫/荧光青冷色调；仅改 r/g/b 数值，alpha 不变。
+   - 校验：127 个文件中非颜色行差异为 0；shader 引用、路径、其他属性未改。
+
+【验收核对】
+- Art 张数：UI 29 / Sprites 根 26 / Textures 15 / AdSDK 21 / Icons 7，全部齐全。
+- 尺寸：所有换皮图片与备份逐张一致，尺寸不符 0 张。
+- alpha 轮廓：所有 RGBA 图片与备份逐字节一致，失配 0 张。
+- .meta：232 个改动文件中 .meta 改动为 0，guid 未变。
+- 音频与字体：15 个 .ttf/.otf/.mp3/.wav 等文件改动为 0。
+- 广告素材：ima1.png 与备份逐字节一致；AdManager.cs / AdSliderBar.cs / TikTokPlatform.cs 字节一致（AppId/广告位 ID 未动）。
+- 保护目录：OPS/、Shaders/Toony Colors Pro/、_AssetStore 除 Cartoon FX 颜色外改动为 0。
+- 未触碰：tt-minigame/、game.json、project.config.json、_AssetStore 其他插件、数值类资产、玩法/数值/关卡结构。
+- 场景 YAML：行数与备份一致；Loading.unity、MainMenu.prefab、Menu Panel.prefab、Lost Panel.prefab、Win Panel.prefab 各仅 1 行 m_text 不同，hierarchy 未变。
+- 旧词：可编辑范围内「云间收集星光 / 踏入云间 / 星光散落 / 星光满载 / 收集星光 / 星光改造 / 「星光」 / 1000 星光」命中均为 0。
+- 保留说明：AdSDK 文件名「云间收集.png」按同名覆盖要求保留；第三方插件文档中的「抖音云」等通用词属于受保护文件，未改动。
+
+【与原始验收条款的差异（按用户确认执行）】
+- .cs diff 非零：仅 2 个 .cs、共 4 行文案字符串/注释发生变化。
+- Cartoon FX 位于 _AssetStore，但按用户确认仅改颜色数值。
+- Art/Textures 按 15 张验收（含 SphereAlbedo.tif）。
+
+【效果修正（14:33 用户反馈「效果不对」后）】
+- 二次备份：_Backup/探索星空之地_效果修正前_20261219_143341/
+- 问题定位：场景整片紫来自 Art/Textures 紫色填充 + 天空盒 Default.mat 紫色 GroundColor + 环境光；底部「拾光」为 van.prefab 旧文案；3D 主角/ATM 为带骨骼/形变动画的 SkinnedMeshRenderer，直接换模型会破坏动画与吹气玩法。
+- 修正内容：
+  1) Art/Textures 15 张全部重绘为深空蓝主调（星紫点缀、荧光青高光），尺寸/alpha 不变。
+  2) Skybox_Yellow.png 重绘为深蓝星空；Default.mat / Skybox_Mat.mat 的 GroundColor/SkyTint 改为深空蓝。
+  3) Main/GD/Loading/Design 场景的雾色、环境光 Sky/Equator/Ground、阴影色改为深空蓝紫（仅 YAML 颜色数值，行数不变）。
+  4) van.prefab 文案「拾光」→「探索星空」，「启程」→「星海启航」。
+  5) Star.mat 星尘荧光青紫、Orange.mat（角色）宇航服白青、Hose.mat 能量束青、Money_Starlight.mat 发光青（仅颜色数值，不改 shader/网格/动画）。
+  6) gamelogo.png 重绘，标题「探索星空之地」居中清晰；CloudSea_Tile 星云浮层紫色收敛。
+- 3D 造型说明：因角色/ATM 带骨骼与形变动画，未替换 FBX 网格；已通过材质配色与贴图实现主题化，玩法/动画/数值/关卡结构保持不变。如需真正的低模宇航员与星球碎片造型，需另行确认是否接受替换网格带来的动画风险。
+- 修正后验收：累计改动 243 文件；音频字体/meta 改动 0；广告 ID 文件与 ima1/ima2 字节一致；图片尺寸与 alpha 失配 0；场景/prefab YAML 行数不变；旧词（含拾光/启程）命中 0。
+
+【大字修正（14:40 用户反馈「大字糊在场景上」后）】
+- 三次备份：_Backup/大字修正前_20261219_144245/
+- 问题定位：截图里铺满屏幕的半透明紫字来自 MainMenu.prefab / Menu Panel.prefab / Loading.unity / van.prefab 的 TextMeshPro 文字组件（字号 75/184/116/8，白色字体材质在紫色天空盒下显紫）。原始游戏就有这些大字，换皮后文案变长更突兀。
+- 修正内容（按用户确认「缩小字号 + 改荧光青」）：
+  1) MainMenu.prefab「踏入星云」字号 75.15→36、Menu Panel.prefab 字号 184→48、Loading.unity「探索星空之地」字号 116→48，m_fontSize 与 m_fontSizeBase 同步。
+  2) 上述文字及 van.prefab「探索星空」「星海启航」的 m_fontColor 由白色改为荧光青 {r:0.35,g:0.94,b:1,a:1}，m_fontColor32 rgba 由 4294967295 改为 4294963289。
+  3) 未改 shader、未改文案内容、未改 hierarchy、未改红色调试字（AdSDK 受保护，按用户确认不动）。
+- 字节级 diff 确认：4 个文件仅目标颜色/字号行变化（每个 3-4 行），行数与 CRLF 换行结构完全一致。
+- 最终验收：累计改动 243 文件；音频字体/meta 改动 0；广告 ID 与 ima1 字节一致。
+
+【亮度与宇航员修正（14:46 用户反馈「看不清、不是宇航员」后）】
+- 四次备份：_Backup/宇航员前_20261219_144722/
+- 问题定位：贴图与环境光过暗导致场景一片深蓝黑看不清；角色仍是原始小人（character_blendshape.fbx 带骨骼动画）。
+- 修正内容：
+  1) 15 张 Art/Textures 贴图做 gamma 提亮（0.62 次幂）+ 对比度 1.12，alpha 轮廓不变。
+  2) Main.unity 环境光 Sky/Equator/Ground 提升亮度（如 Ground 0.10/0.14/0.32 → 0.38/0.45/0.70），保持深空色调。
+  3) 新建真正的 Q 版小宇航员：新增 Prefabs/AstronautSuit.prefab（头盔+舷窗+身体+背包+双推进器+四肢+粗描边，共 12 个部件），用 Unity 内置几何体 Mesh 与粗描边材质拼装；新增 5 个专用材质 Art/Materials/Spacesuit/（宇航白、星空蓝、荧光青舷窗、推进器发光、深色描边）。
+  4) 挂载到 Prefabs/Character.prefab 根节点下作为视觉子节点（新增 1 个 PrefabInstance），整体 scale 1.35 以包住原小人；未隐藏、未删除原角色网格，动画/脚本/数值组件全部保留不动。
+- 层级说明：按用户确认接受，Character.prefab 新增视觉子节点；原角色骨骼、动画、脚本引用、数值、关卡结构均未改动。
+- 验收：新增 12 个文件（1 prefab + meta、5 mat + meta）；累计改动 256 文件 + 新增 12；已有 .meta 改动 0（guid 全保留）；音频字体改动 0；AdManager.cs、ima1.png 字节一致。
+
+【贴图结构修复（14:57 用户反馈「一片颜色与标题不符、探索区域看不清」后）】
+- 根因：前几轮用程序生成的纯色网格+线条贴图覆盖了原贴图，抹掉了原 atlas 的图案细节（墙面窗户、路面车道线、ATM 按钮面板、车身等），导致场景变成「蓝图」、看不清、失去游戏质感。
+- 修复：从换皮前备份恢复 15 张原贴图作为底图，改用 HSV 色相映射保留原图案结构——按原亮度插值深空蓝→荧光青，暖色区域映射为星紫，极暗区域保留为深色描边。图案/明暗/层次全部保留，仅替换为星空色系。
+- 说明：此轮只改 15 张 Art/Textures 的像素，尺寸/alpha 不变；未再动其它文件。
+
+【B 方案 + 米白地面修复（15:02 用户确认要 B 方案、指出米白地面不搭）】
+- 五次备份：_Backup/B方案前_20261219_150254/
+- 米白地面根因：场景中两个 Plane 共用 Art/Materials/Plane.mat，其 Toony Colors Pro shader 的 _HColor（高光）/_SColor（阴影）/_RimColor 都是灰白色，ramp 把地面渲染成米白，与星空场景不搭。
+- 修复 Plane.mat（仅颜色数值，不改 shader）：_BaseColor→紫(0.48,0.32,0.78)、_Color→淡紫(0.92,0.80,1)、_HColor→亮紫(0.72,0.55,0.98)、_SColor→深紫(0.30,0.20,0.52)、_RimColor→荧光青(0.45,0.92,1)、_SpecularColor→青(0.55,0.90,1)。
+- B 方案贴图：15 张 Art/Textures 从换皮前原图重做色相映射——紫粉为主（亮部粉紫、暗部深紫蓝）、青色仅用于高光点缀、暖色区映射粉、极暗区保留深色描边。保留原贴图全部图案细节（窗户/ATM面板/车身/车道线），看得清且有游戏质感。
+- 截图底部「探索星」为 van.prefab 的 3D 文字（字号8，贴在货车上被画面边缘截断），非游戏内常驻标题；未擅自新增常驻标题栏（避免改 UI 层级）。
+- 验收：累计改动 260 文件 + 新增 13；已有 .meta 改动 0；音频字体改动 0；图片尺寸/alpha 失配 0；AdManager.cs、ima1.png 字节一致。
+
+【场景物件造型改造（15:08 用户指出「和星空没关系」，确认允许改造造型后）】
+- 六次备份：_Backup/场景物件改造前_20261219_150928/
+- 根因：这是「吹爆ATM」游戏，场景本体是办公室（办公桌/电脑/椅/ATM/货车/隔断），仅改颜色无法变成星空。按用户确认「允许改造造型、保留位置/脚本/碰撞/数值/关卡逻辑、全部场景物件」执行。
+- 造型改造：
+  1) 办公家具（desk/computer_screen/DeskChair/bookcase/box1-3/rack）：MeshFilter.m_Mesh 替换为 Unity 内置几何体（Sphere/Cube/Cylinder，guid 0000000000000000e000000000000000），材质换成陨石/星球色（新增 Meteor_Rock/Cyan、Planet_Pink/Purple 材质）。
+  2) ATM（被吹对象）：新增 PlanetBalloon.prefab（紫色星球气球+荧光青舷窗+双推进器+描边）挂到 ATM 根节点；ATM.mat 高光/阴影色改星球紫，保留吹气形变脚本与物理。
+  3) 货车：新增 SpaceshipDecor.prefab（驾驶舱+舷窗+双引擎）挂到 van 根节点；van.mat 改飞船金属蓝。
+  4) 场景背景：新增 StarfieldDecor.prefab（8 个漂浮星球/陨石/星尘）挂到 Main.unity 根，营造深空浮岛感。
+- 全部用新增 prefab/材质 + 修改 mesh 引用/颜色数值实现；未改任何 .cs、脚本 GUID、碰撞体、数值资产、关卡逻辑；原物件节点保留。
+- 验收：累计改动 285 文件 + 新增 27；已有 .meta 改动 0（guid 全保留）；音频字体改动 0；AdManager.cs、ima1.png 字节一致；Main.unity/ATM/van/Character prefab 均为合法 YAML 头。
+
+【地面与天空米白修复（15:21 用户指出「地图不像星空、米白区域还在」）】
+- 七次备份：_Backup/地面修复前_20261219_152153/
+- 根因定位：
+  1) Plane.mat 的 _MainTex 用的是 Unity 内置白色贴图（fileID 10309），经 Toony ramp 渲染成米白/粉色。
+  2) road_straight/turn 用 Yellow_Test.mat（米黄），floor 用 tile.mat/walls.mat，均经 ramp 变浅。
+  3) 天空盒 Default.mat 的 _CloudsLightColor 是米白(1,0.95,0.88)、_EquatorColor 淡紫，云层渐变产生大片粉/米白。
+- 修复：
+  1) 新建 Ground_Nebula / Ground_Nebula2 材质（URP Lit，直接引用 CloudSea_Tile 星云贴图，无 Toony ramp），Main.unity 两个 Plane 的材质引用由 Plane.mat 换成 Ground_Nebula。
+  2) floor.prefab / floor 2 Variant / road_straight / road_turn 的材质引用换成 Ground_Nebula；Yellow_Test/tile/tile 2/walls/road 材质颜色改深空紫蓝。
+  3) 天空盒 Default.mat 的云层/赤道/天空色由米白淡紫改为深空蓝（_CloudsLightColor 0.22/0.30/0.62、_EquatorColor 0.16/0.14/0.42、_SkyColor 0.06/0.08/0.26）；Skybox_Mat 同步改深空色。
+- 验收：累计改动 298 文件 + 新增 31；已有 .meta 改动 0；音频字体改动 0；AdManager.cs、ima1.png 字节一致。
+
+【旧 logo 残留修复（15:27 用户指出「还有上一个游戏的 logo」）】
+- 根因：前几轮给 logo 图片叠加新文案时，保留了原图 alpha 通道，而原图旧文字「云间收集星光」的 alpha 是不透明的——旧文字形状透过新图背景保留下来，与新文案叠在一起显示。Logo_in_game.png 被 Menu Panel 引用并放大铺在场景中央，就是截图红框里的旧 logo。
+- 修复：彻底重绘 4 张 logo 图（Logo_in_game.png、AdSDK logo.png、gamelogo.png、New_Banner_BlowUp_ATM.png）——深空星空背景 + 星球 + 青色「探索星空之地」，输出不透明 RGBA（alpha 全 255），不再保留旧图任何像素/alpha。旧文字完全消失。
+- 全局核验：工作区所有 .unity/.prefab 的 m_text 均为新文案，「云间收集星光」仅存在于 tt-minigame/webgl 旧构建（12/14）与变更记录中；Unity Editor 运行的工程文件已无旧游戏名。
+- 验收：累计改动 298 文件 + 新增 31（logo 图为覆盖更新）；已有 .meta 改动 0；音频字体改动 0；AdManager.cs、ima1.png 字节一致。
+
+未推送 git。
+
+[2026-12-19 15:45 第三轮迭代：星星发白 / 汽车换飞船 / 地面感弱]
+备份: _Backup/星空迭代3_星星飞船地面_20261219_154537/
+1. 星星发白根因: Money/Money Fall 拾取星使用 Art/Materials/Star.mat (TCP2 卡通shader ramp重映射洗白)
+   -> Star.mat shader 改为 URP Lit + _EMISSION, 青色 (0.3,0.88,1) + HDR自发光 (0.5,1.8,2.4)
+2. 汽车->宇宙飞船 (Prefabs/van.prefab, 不改hierarchy只换mesh/变换/材质):
+   车身 SM_Veh_Car_Van_side -> 胶囊体横置飞船主体 (Suit_白) + MeshCollider同步
+   side.001 -> 驾驶舱圆顶球 (Visor_Cyan)  side.002 -> 尾部引擎块 (Suit_Blue)
+   door_trunk_2.001/.002 -> 左右引擎喷口圆柱 (Thruster_Glow, 已开启自发光)
+   两个车轮 -> 悬浮光垫扁球 (Thruster_Glow)
+   所有 mesh 换为 Unity 内置几何体, SpaceshipDecor 挂件保留
+3. 地面星空化: CloudSea_Tile.png 重绘为深空星云(紫/蓝/暗void+150星尘+55星点+10闪光星), 可无缝平铺
+   Ground_Nebula(.2).mat 颜色乘数改白, 让贴图原色显示, Smoothness 0.15
+
+[2026-12-19 16:10 第四轮迭代：双主角 / 水印 / 横幅融入]
+备份: _Backup/星空迭代4_水印角色横幅_20261219_160757/
+1. 动画两个主角根因: Character.prefab 同时渲染 Mixamo原始模型(character_blendshape, 带骨骼动画)
+   + AstronautSuit(固定在根上不跟动画), 动画一播就分离成两套
+   -> 在 Character Player.prefab / Character Enemy.prefab 的 PrefabInstance 里
+      对转发fileID 1149921570546249498 (FBX内部渲染器, 原有m_Materials覆盖证明有效) 加 m_Enabled=0
+      隐藏原始模型, 只留宇航服
+2. 收取按钮水印: claim_btn.png 是Pollinations生成带水印 -> PIL重绘蓝色渐变胶囊按钮(青色描边+高光), 无水印
+3. 横幅不融入: Logo_in_game.png 重绘 -> 深空星云渐变背景+星点+暗角, 青色发光标题+暗紫描边, 去掉大紫圆和云朵
+4. 紫色"第二辆车": van.prefab 里旧 SpaceshipDecor 挂件(缩放3悬在车后z=-6)在胜利镜头像另一辆车
+   -> 整个 PrefabInstance + stripped transform + m_Children 引用一并移除, 只留真正拼的飞船主体
+
+[2026-12-19 16:15 角色恢复]
+备份: _Backup/角色恢复_*/
+问题: m_Enabled=0 隐藏原模型后角色完全消失(宇航服部件散落不成形, 实际上从未贴合角色)
+方案: 1) 移除 Character Player/Enemy.prefab 中的 m_Enabled=0 覆盖, 恢复原始Mixamo动画角色
+      2) 从 Character.prefab 移除 AstronautSuit PrefabInstance(散件是"第二个主角"的元凶)
+      3) Orange.mat(TCP2近白) 换 URP Lit 白色(0.93,0.96,1), 仅Character Player引用, 给角色白色宇航服观感
+
+[2026-12-19 16:35 UI可读性修复]
+备份: _Backup/UI可读性_*/
+1. AdConfirm.prefab(跳过本关弹窗): 标题/副标题 UI.Text 黑色->白色 (原黑字压紫底看不清)
+2. 侧边栏底板.png (弹窗+教程共用底板): 重绘为深空渐变+星点+淡星云, 去掉大紫团, 保留原alpha形状
+3. Icon_pause.png 暗紫行星提亮(粉紫+青环), 暗底上清晰可见
+
+[2026-12-19 16:42 教程侧边栏面板可读性二修]
+备份: _Backup/教程面板_*/
+根因: cebianPanel 面板背景"go"用的是 按钮.png(带大紫圆的深紫按钮图被拉伸成整面板), 上轮改的侧边栏底板.png只是内部box
+1. 按钮.png 重绘: 深空渐变+星点+淡星云晕+青色细描边(去大紫圆), 保留原alpha; 同图也被AdConfirm用, 一并变干净
+2. close (2).png 重绘: 暗紫底+亮青色X(发光), 原本暗紫圆看不清
+3. cebianPanel.prefab 4个 Text(Legacy) 深灰色(0.196) -> 白色
+
+[2026-12-19 16:48 两个HUD按钮提亮]
+备份: _Backup/按钮图标提亮_*/
+- 左上"重玩"按钮 = Art/Sprites/UI/Icon_retry.png (Play Panel.prefab 的 Replay 引用): 原暗紫环几乎看不见 -> 重绘为亮紫渐变圆形徽章+青色发光描边+白色粗圆箭头+光晕
+- 左中"设置"按钮 = Art/Sprites/UI/Icon_setting.png (Settings View.prefab Open Btn 引用): 原暗齿轮 -> 重绘为粉紫渐变徽章+青边+白色齿轮+青色圆心
+
+[2026-12-19 16:56 局内侧边栏按钮提亮]
+备份: _Backup/侧边栏按钮_*/
+- 局内左中"侧边栏"按钮(场景 Main.unity cebianBtn)用的是 AdSDK/Resources/微信图片_20261118153739_116_87.png(93x98 深紫圆环),
+  不是 Icon_setting.png(那个只在主菜单Menu Panel用)
+- 重绘为同系列亮紫渐变徽章+青色发光描边+白色"窗口+高亮侧栏"图标, 保持原93x98尺寸
+
+[2026-12-19 17:00 Logo融入环境]
+备份: _Backup/logo融入_*/
+- Logo_in_game.png 原为全不透明矩形(alpha全255) -> 深色矩形硬边贴在场景上
+- 重绘: 椭圆径向alpha遮罩(中心峰值~0.65)+高斯羽化, 四边alpha=0完全透明; 保留深空星云底/星点/青色发光标题
+- 预览叠在蓝紫场景上无矩形边界, 背景透出
